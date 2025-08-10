@@ -1,0 +1,112 @@
+body{
+    background-image: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+    font-family: sans-serif;
+    font-weight:lighter;
+}
+ul{
+    list-style-type: none;
+    padding: 25px;
+    margin-left: 140px;
+    margin-bottom: 50px;
+    margin-top: 5px;
+    padding-top: 5px;
+}
+li a{
+    float: left;
+     margin-left: 10px;
+     background-color: white;
+     width: 130px;
+     height: 20px;
+     justify-content: center;
+     text-align: center;
+     padding-top: 5px;
+     border: 2px solid lightskyblue;
+     display: inline;
+     font-size: 12px;
+}
+li a:hover{
+    border: 2px solid rgb(3, 74, 98);
+    color: lightskyblue;
+    transition: 0.5s ease;
+    transition: scale(1.1);
+}
+a{
+   text-decoration: none;
+   color: black;
+}
+.logo{
+    margin-left: 500px;
+    padding: 0;
+    border-radius: 50%;
+}
+.row{
+    background-color: whitesmoke;
+    width: 860px;
+    height: 1700px;
+    margin-left: 170px;
+    margin-top: -25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.order{
+    margin-left: 30px;
+    
+}
+.bot{
+    margin-left: 30px;
+    border: 2px solid lightskyblue;
+    border-radius:75px ;
+    width: 200px;
+    height: 30px;
+    float: left;
+}
+.dot{
+    background-color: green;
+    width: 10px;
+    height: 10px;
+    border-radius: 50px;
+    float: left;
+    margin-right: 10px;
+    margin-left: 20px;
+    margin-top: 9px;
+}
+.pick{
+     width: 200px;
+     height: 40px;
+     gap: 0;
+     background-color: rgb(218, 241, 255);
+     border: 1px solid lightskyblue;
+}
+.deli{
+     width: 200px;
+     height: 40px;
+      border: 0px solid white;
+}
+.box{
+  margin-top: 60px;
+  margin-left: 30px;
+  row-gap: 0;
+}
+.row1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    color: brown;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.col1{
+    width: 200px;
+    height: 200px;
+    margin-left: 30px;
+    margin-top: 150px;
+    margin-right: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-size: 14px;
+}
+p{
+    font-size: 12px;
+}

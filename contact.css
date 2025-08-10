@@ -1,0 +1,116 @@
+body{
+   background-image: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+    font-family: sans-serif;
+    font-weight:lighter;
+}
+ul{
+    list-style-type: none;
+    padding: 25px;
+    margin-left: 140px;
+    margin-bottom: 50px;
+    margin-top: 5px;
+    padding-top: 5px;
+}
+li a{
+    float: left;
+     margin-left: 10px;
+     background-color: white;
+     width: 130px;
+     height: 20px;
+     justify-content: center;
+     text-align: center;
+     padding-top: 5px;
+     border: 2px solid lightskyblue;
+     display: inline;
+     font-size: 12px;
+}
+li a:hover{
+    border: 2px solid rgb(3, 74, 98);
+    color: lightskyblue;
+    transition: 0.5s ease;
+    transition: scale(1.1);
+}
+a{
+   text-decoration: none;
+   color: black;
+}
+.logo{
+    margin-left: 500px;
+    padding: 0;
+    border-radius: 50%;
+}
+.row{
+    background-color: whitesmoke;
+   width: 850px;
+   height: 1650px;
+   margin-left: 180px;
+   margin-top: -30px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+   font-weight: lighter;
+   color: brown;
+}
+.col1{
+    width: 400px;
+    height: 450px;
+    float: left;
+    margin-top: 22px;
+}
+.col2{
+    width: 400px;
+    height: 150px;
+    float: right;
+    margin-top: 10px;
+    margin-right: 50px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+
+}
+form{
+   font-size: 14px;
+   font-weight: lighter;
+   color: black;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+label{
+     width: 60px;
+     margin-left: 30px;
+     font-weight: lighter;
+}
+input{
+    display: block;
+    width: 250px;
+    height: 30px;
+    margin-left: 420px;
+    border: 2px solid lightblue;
+    border-radius: 90px;
+    background-color: white;
+    margin-top: 5px;
+    color: brown;
+}
+input:hover{
+    border: 2px solid rgb(4, 188, 250);
+}
+::placeholder{
+    color: brown;
+    font-size: 10px;
+    text-align: center;
+}
+.message{
+    width: 250px;
+    height: 100px;
+    border-radius: 80px;
+}
+.but{
+    width: 150px;
+    height: 40px;
+    color: rgb(6, 178, 246);
+    background-color: rgb(183, 220, 244);
+    margin-left: 600px;
+    margin-top: 20px;
+    border: 2px solid rgb(194, 194, 248);
+}
+.but:hover{
+    color: whitesmoke;
+    background-color:cadetblue;
+}

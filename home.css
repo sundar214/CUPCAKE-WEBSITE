@@ -1,0 +1,150 @@
+body{
+    background-image: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+    font-family: sans-serif;
+    font-weight:lighter;
+}
+.slideshow-container{
+    box-sizing: border-box;
+    width:700px ;
+    height: 600px;
+    position: relative;
+    margin-left: 250px;
+    padding-bottom: 0;
+    margin-top: -30px;
+    border: 1.5px solid white;
+}
+.mySlides{
+    display: none;
+}
+img{
+    vertical-align: middle;
+}
+.fade {
+    animation-duration: 1.5s;
+    transition:ease-in-out;
+}
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
+ul{
+    list-style-type: none;
+    padding: 25px;
+    margin-left: 140px;
+    margin-bottom: 50px;
+    margin-top: 5px;
+    padding-top: 5px;
+}
+li a{
+    float: left;
+     margin-left: 10px;
+     background-color: white;
+     width: 130px;
+     height: 20px;
+     justify-content: center;
+     text-align: center;
+     padding-top: 5px;
+     border: 2px solid lightskyblue;
+     display: inline;
+     font-size: 12px;
+}
+li a:hover{
+    border: 2px solid rgb(3, 74, 98);
+    color: lightskyblue;
+    transition: 0.5s ease;
+    transition: scale(1.1);
+}
+a{
+   text-decoration: none;
+   color: black;
+}
+.logo{
+    margin-left: 500px;
+    padding: 0;
+    border-radius: 50%;
+}
+.row{
+    width: 900px;
+    height: 250px;
+    margin-left: 200px;
+    padding-top: 0;
+}
+.col1{
+   float: left;
+   padding:5px;
+}
+.col2{
+  float: left;
+   padding:5px;
+}
+.col3{
+    float: left;
+   padding:5px;
+}
+.g1{
+    width: 250px;
+    height: 250px;
+    padding-top: 0;
+    margin-top: 0;
+    border: 5px solid white;
+}
+.g2{
+    width: 250px;
+    height: 250px;
+    padding-top: 0;
+    margin-top: 0;
+    border: 5px solid white;
+}
+.g3{
+    width: 250px;
+    height: 250px;
+    padding-top: 0;
+    margin-top: 0;
+    border: 5px solid white;
+}
+.g1:hover{
+    opacity:0.7;
+    filter: blur(0px) grayscale(0%) brightness(1);
+    backdrop-filter: blur(5px);
+}
+.g2:hover{
+    opacity:0.7;
+    backdrop-filter: blur(5px);
+}
+.g3:hover{
+    opacity:0.7;
+    backdrop-filter: blur(5px);
+}
+.row1{
+    width: 1020px;
+    height: 300px;
+    margin-left: 100px;
+}
+.col4{
+     float: left;
+     margin-top: 60px;
+     margin-left: 220px;
+     text-align: center;
+     align-items: center;
+     justify-content: center;
+
+}
+.col5{
+     float: left;
+      margin-top: 60px;
+      margin-left: 140px;
+      text-align: center;
+     align-items: center;
+     justify-content: center;
+}
+.col6{
+     float: left;
+      margin-top: 60px;
+      margin-left: 140px;
+      text-align: center;
+     align-items: center;
+     justify-content: center;
+}
